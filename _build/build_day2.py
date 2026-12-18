@@ -246,7 +246,7 @@ body = ('<body><a class="sig" href="https://sourcebook.feelyoworks.kr/" target="
         '<div class="grp"><div class="issue">과정 · 2026.12.16–18</div><a class="nav" href="index.html">과정 안내</a>'
         '<div class="issue">1일차 · 12/16 수</div><a class="nav" href="day1.html">에이전트와 스킬 만들기</a>'
         + nav +
-        '<div class="issue">다음 일차</div><div class="off">3일차 앱 배포 <small>12/18</small></div><a class="nav" href="resources.html">참고자료·공유자료</a></div>'
+        '<div class="issue">3일차 · 12/18 금</div><a class="nav" href="day3.html">앱 배포와 함께 쓰기</a><a class="nav" href="resources.html">참고자료·공유자료</a></div>'
         '<div class="foot">한국표준협회 · 비개발자를 위한 나만의 AI Agent 완성<br>회사 자료는 기밀을 지운 복사본으로만 써요.</div></aside>'
         '<main id="top"><div class="wrap"><div class="hero"><div><div class="kicker">2일차 · 2026.12.17 목</div>'
         '<h1><span style="font-weight:300">도구를 연결하고</span><br>업무 앱 기획·구현</h1>'
